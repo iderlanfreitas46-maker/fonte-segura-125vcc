@@ -1,0 +1,32 @@
+# ⚡ Fonte Segura 125Vcc — Dependências Python
+# Iderlan Freitas — Eng. Eletricista
+
+# Animações
+manim>=0.18.0
+
+# Notebooks e análise
+jupyter>=1.0.0
+jupyterlab>=4.0.0
+ipywidgets>=8.0.0
+notebook>=7.0.0
+
+# Computação científica
+numpy>=1.24.0
+scipy>=1.10.0
+pandas>=2.0.0
+
+# Visualização
+matplotlib>=3.7.0
+plotly>=5.14.0
+
+# Relatório PDF
+reportlab>=4.0.0
+pillow>=10.0.0
+
+# Terminal interativo
+rich>=13.0.0
+
+# Utilitários
+ipython>=8.0.0
+nbformat>=5.0.0
+nbconvert>=7.0.0

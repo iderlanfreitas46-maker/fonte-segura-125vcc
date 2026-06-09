@@ -1,0 +1,25 @@
+name: fonte-segura-125vcc
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - jupyter
+  - jupyterlab
+  - ipywidgets
+  - notebook
+  - ipython
+  - pillow
+  - ffmpeg
+  - pip
+  - pip:
+    - manim>=0.18.0
+    - plotly>=5.14.0
+    - reportlab>=4.0.0
+    - rich>=13.0.0
+    - nbformat>=5.0.0
+    - nbconvert>=7.0.0
